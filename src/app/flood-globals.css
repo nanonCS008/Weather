@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* Leaflet: load only when map is used (map page uses dynamic import) */
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --background: #0c1222;
+  --foreground: #e2e8f0;
+  --accent: #14b8a6;
+  --glow: rgba(20, 184, 166, 0.25);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji";
+  min-height: 100vh;
+}
+
+/* Atmospheric background: deep blue/teal gradient + subtle grid */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(180deg, #0c1222 0%, #0f1729 25%, #0e1c2e 50%, #0c1628 100%),
+    radial-gradient(ellipse 120% 80% at 50% -20%, rgba(20, 184, 166, 0.12), transparent 50%),
+    linear-gradient(to right, rgba(15, 23, 42, 0.4) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.4) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Leaflet popups: dark panel so white text is readable */
+.leaflet-popup-content-wrapper {
+  background: rgba(15, 23, 42, 0.96);
+  color: #e2e8f0;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+.leaflet-popup-tip {
+  background: rgba(15, 23, 42, 0.96);
+}
+.leaflet-popup-content {
+  margin: 0.75rem 1rem;
+  min-width: 200px;
+}
+.leaflet-container a.leaflet-popup-close-button {
+  color: rgba(255, 255, 255, 0.7);
+}
+.leaflet-container a.leaflet-popup-close-button:hover {
+  color: #fff;
+}
+
