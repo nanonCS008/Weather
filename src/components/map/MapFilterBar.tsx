@@ -30,10 +30,10 @@ export function MapFilterBar({
             type="button"
             onClick={() => onToggle(it.key)}
             className={cn(
-              "inline-flex items-center gap-2 rounded-full border px-3 py-2 text-xs font-semibold transition-colors",
+              "inline-flex items-center gap-2 rounded-full border px-2.5 py-1.5 text-xs font-semibold transition-colors",
               active
-                ? "border-teal-300/30 bg-teal-500/15 text-teal-100"
-                : "border-white/10 bg-white/5 text-white/70 hover:bg-white/8"
+                ? "border-teal-400/50 bg-teal-500/30 text-white"
+                : "border-slate-500/50 bg-slate-800/80 text-slate-300 hover:bg-slate-700/80 hover:text-slate-100"
             )}
             aria-pressed={active}
           >

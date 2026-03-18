@@ -55,3 +55,10 @@ body::before {
   color: #fff;
 }
 
+/* Force map container to have dimensions (fixes blank map in Next.js) */
+.leaflet-container {
+  height: 100% !important;
+  width: 100% !important;
+  z-index: 1;
+}
+

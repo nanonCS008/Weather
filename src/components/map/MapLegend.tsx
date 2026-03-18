@@ -20,34 +20,28 @@ function riskDot(risk: RiskLevel) {
 export function MapLegend() {
   return (
     <div className="grid gap-2 text-xs">
-      <div className="flex items-center justify-between gap-3">
-        <div className="font-bold tracking-wide text-white/90">Legend</div>
-        <div className="text-white/60">Live signals</div>
-      </div>
-
-      <div className="grid gap-2 rounded-2xl border border-white/10 bg-black/15 p-3">
+      <div className="font-bold tracking-wide text-slate-300">Legend</div>
+      <div className="grid gap-2 rounded-xl border border-slate-600/50 bg-slate-800/60 p-3">
         <div className="flex items-center justify-between gap-3">
-          <div className="inline-flex items-center gap-2 text-white/85">
-            <Droplets className="h-4 w-4 text-teal-300" aria-hidden="true" />
+          <div className="inline-flex items-center gap-2 text-slate-200">
+            <Droplets className="h-4 w-4 text-teal-400" aria-hidden="true" />
             Sensors
           </div>
-          <div className="text-white/60">Rain + water level</div>
+          <div className="text-slate-400">Rain + water level</div>
         </div>
-
         <div className="flex items-center justify-between gap-3">
-          <div className="inline-flex items-center gap-2 text-white/85">
-            <MapPin className="h-4 w-4 text-amber-200" aria-hidden="true" />
+          <div className="inline-flex items-center gap-2 text-slate-200">
+            <MapPin className="h-4 w-4 text-amber-400" aria-hidden="true" />
             Community reports
           </div>
-          <div className="text-white/60">Depth + verification</div>
+          <div className="text-slate-400">Depth + verification</div>
         </div>
-
         <div className="flex items-center justify-between gap-3">
-          <div className="inline-flex items-center gap-2 text-white/85">
-            <Layers3 className="h-4 w-4 text-white/90" aria-hidden="true" />
+          <div className="inline-flex items-center gap-2 text-slate-200">
+            <Layers3 className="h-4 w-4 text-slate-300" aria-hidden="true" />
             Risk zones
           </div>
-          <div className="flex items-center gap-2 text-white/60">
+          <div className="flex items-center gap-2 text-slate-400">
             <span className="inline-flex items-center gap-1">
               {riskDot("watch")}
               Watch
@@ -64,11 +58,11 @@ export function MapLegend() {
         </div>
 
         <div className="flex items-center justify-between gap-3">
-          <div className="inline-flex items-center gap-2 text-white/85">
-            <AlertTriangle className="h-4 w-4 text-red-300" aria-hidden="true" />
+          <div className="inline-flex items-center gap-2 text-slate-200">
+            <AlertTriangle className="h-4 w-4 text-red-400" aria-hidden="true" />
             Alerts
           </div>
-          <div className="text-white/60">Action recommended</div>
+          <div className="text-slate-400">Action recommended</div>
         </div>
       </div>
     </div>
